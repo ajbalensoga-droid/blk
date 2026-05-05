@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLACKPINK</title>
+  <style>
+   
+
+    header {
+      background-color: #f54295;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: #0e0107;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 0 10px rgba(247, 246, 247, 0.5);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .name {
+      font-size: 22px;
+      color: #f3f1f2;
+      margin-top: 10px;
+    }
+
+    .info {
+      margin-top: 10px;
+      color: #f3f1f2;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #f6f1f1;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  BLACKPINK
+</header>
+<nav style="background:black; padding:10px; text-align:center;">
+  <a href="#" style="color:white; margin:10px;">Home</a>
+  <a href="#solos" style="color:white; margin:10px;">Solos</a>
+  <a href="#discography" style="color:white; margin:10px;">Songs</a>
+</nav>
+
+<div class="container">
+
+  <div class="card">
+   <img src="images/jisoo.jpg" alt="Jisoo">
+    <div class="name">Jisoo</div>
+    <div class="info">
+      Full Name: Kim Jisoo<br>
+      Age: 29<br>
+      Birthday: January 3, 1995<br>
+      Position: Lead Vocalist, Visual<br>
+      Nationality: Korean
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images/jennie.jpg" alt="Jennie">
+    <div class="name">Jennie</div>
+    <div class="info">
+      Full Name: Jennie Kim<br>
+      Age: 28<br>
+      Birthday: January 16, 1996<br>
+      Position: Main Rapper, Lead Vocalist<br>
+      Nationality: Korean
+    </div>
+  </div>
+
+  <div class="card">
+   <img src="images/rose.jpg" alt="Rosé">
+    <div class="name">Rosé</div>
+    <div class="info">
+      Full Name: Park Chaeyoung<br>
+      Age: 27<br>
+      Birthday: February 11, 1997<br>
+      Position: Main Vocalist, Lead Dancer<br>
+      Nationality: Korean-New Zealander
+    </div>
+  </div>
+  <div class="card">
+    <img src="images/lisa.jpg" alt="Lisa">
+    <div class="name">Lisa</div>
+    <div class="info">
+      Full Name: Lalisa Manoban<br>
+      Age: 27<br>
+      Birthday: March 27, 1997<br>
+      Position: Main Dancer, Lead Rapper, Maknae<br>
+      Nationality: Thai
+    </div>
+  </div>
+  
+</div>
+<div onclick="lightstick()" style="text-align:center; margin:20px;">
+  <button style="padding:15px; font-size:18px; background:#ff1493; color:white; border:none; border-radius:10px;">
+    Turn On Lightstick
+  </button>
+</div>
+
+<script>
+function lightstick() {
+  document.body.style.backgroundColor = "#ff69b4";
+  setTimeout(() => {
+    document.body.style.backgroundColor = "black";
+  }, 300);
+}
+</script>
+
+<!-- VIRAL DANCE VIDEOS -->
+<div class="container">
+
+
+  <div class="card">
+    <div class="name">DDU-DU DDU-DU Dance</div>
+    <iframe width="100%" height="200" src="https://www.youtube.com/embed/IHNzOHi8sJs" allowfullscreen></iframe>
+  </div>
+
+
+  <div class="card">
+    <div class="name">Kill This Love Dance</div>
+    <iframe width="100%" height="200" src="https://www.youtube.com/embed/2S24-y0Ij3Y" allowfullscreen></iframe>
+  </div>
+
+
+  <div class="card">
+    <div class="name">How You Like That Dance</div>
+    <iframe width="100%" height="200" src="https://www.youtube.com/embed/ioNng23DkIM" allowfullscreen></iframe>
+  </div>
+
+
+  <div class="card">
+    <div class="name">Pink Venom Dance</div>
+    <iframe width="100%" height="200" src="https://www.youtube.com/embed/gQlMMD8auMs" allowfullscreen></iframe>
+  </div>
+
+
+</div>
+<!-- FUN FACTS SECTION -->
+<div class="container">
+
+  <div class="card">
+    <div class="name">Fun Facts </div>
+    <div class="info">
+      • Jisoo is the oldest member of BLACKPINK.<br><br>
+      • Jennie lived in New Zealand for 5 years.<br><br>
+      • Rosé can play guitar and piano.<br><br>
+      • Lisa is from Thailand and speaks multiple languages.<br><br>
+      • BLACKPINK is one of the biggest girl groups in the world.
+    </div>
+  </div>
+
+</div>
+<!-- SLIDER SECTION -->
+<style>
+.slider {
+  overflow: hidden;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.slides {
+  display: flex;
+  width: 400%;
+  animation: slide 12s infinite;
+}
+
+.slides img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+}
+
+@keyframes slide {
+  0% { transform: translateX(0%); }
+  20% { transform: translateX(0%); }
+  25% { transform: translateX(-100%); }
+  45% { transform: translateX(-100%); }
+  50% { transform: translateX(-200%); }
+  70% { transform: translateX(-200%); }
+  75% { transform: translateX(-300%); }
+  95% { transform: translateX(-300%); }
+  100% { transform: translateX(0%); }
+}
+</style>
+
+<div class="slider">
+  <div class="slides">
+    <img src="image.jpg/789a1d2602c747bf7af020de8e47d1d1.jpg" alt="BLACKPINK 1">
+    <img src="image.jpg/cbca5c7c9f6f5c49a830219ae908de6c.jpg" alt="BLACKPINK 2">
+    <img src="image.jpg/f706f493d033e402e5af19b2ae511178.jpg" alt="BLACKPINK 3">
+    <img src="image.jpg/20eefd497bf1720caf82c8a2c99f3bdb.jpg" alt="BLACKPINK 4">
+  </div>
+</div>
+<!-- SOLO SECTION -->
+<section id="solos">
+  <div class="container">
+
+    <div class="card">
+      <div class="name">Jisoo - FLOWER </div>
+      <iframe width="100%" height="200" src="https://www.youtube.com/embed/YudHcBIxlYw" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <div class="card">
+      <div class="name">Jennie - SOLO </div>
+      <iframe width="100%" height="200" src="https://www.youtube.com/embed/b73BI9eUkjM" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <div class="card">
+      <div class="name">Rosé - On The Ground </div>
+      <iframe width="100%" height="200" src="https://www.youtube.com/embed/CKZvWhCqx1s" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <div class="card">
+      <div class="name">Lisa - LALISA </div>
+      <iframe width="100%" height="200" src="https://www.youtube.com/embed/awkkyBH2zEo" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+  </div>
+</section>
+
+<section id="discography">
+  <h2 style="text-align:center; color:#f54295;">Popular Songs</h2>
+  <div class="container">
+
+    <div class="card">
+      <div class="name">Boombayah</div>
+      <div class="info">Debut song released in 2016.</div>
+    </div>
+
+    <div class="card">
+      <div class="name">As If It's Your Last</div>
+      <div class="info">A bright and catchy summer song.</div>
+    </div>
+
+    <div class="card">
+      <div class="name">Lovesick Girls</div>
+      <div class="info">Emotional song about love and pain.</div>
+    </div>
+
+    <div class="card">
+      <div class="name">Shut Down</div>
+      <div class="info">A powerful comeback track.</div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+   © 2026 BLACKPINK FAN<br><br>
+  <strong>Credits:</strong>
+  <ul style="list-style-type: none; padding: 0;">
+    <li>🔗 <a href="https://www.facebook.com/share/18do3LAT7y/?mibextid=wwXIfr" target="_blank" style="color:#ff69b4;">Balensoga</a></li>
+    <li>🔗 <a href="https://www.facebook.com/share/1GfregcRFP/?mibextid=wwXIfr" target="_blank" style="color:#ff69b4;">Ezperanzate</a></li>
+    <li>🔗 <a href="https://www.facebook.com/share/1LKMear6ct/?mibextid=wwXIfr" target="_blank" style="color:#ff69b4;">Gabani</a></li>
+    <li>🔗 <a href="https://www.facebook.com/share/1BhZGWYtuX/?mibextid=wwXIfr" target="_blank" style="color:#ff69b4;">Tejor</a></li>
+    <li>🔗 <a href="https://www.facebook.com/dalelygirl/?mibextid=wwXIfr" target="_blank" style="color:#ff69b4;">Bautista</a></li>
+  </ul>
+</footer>
+
+</body>
+</html>
